@@ -1,4 +1,5 @@
-## ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
+## Hey you, yeah you! welcome to my profile! ⸜(｡˃ ᵕ ˂ )⸝♡
+⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
 Hello everyone! I'm Miyuki, I go by she/they! >v<
 ˚.⋆꒰১ About Me ໒꒱⋆.˚
 Hi everyone! I'm a student Game Developer, with a deep passion for coding things! I make games whenever I can, although I may be going into perhaps the most busiest few years of my life soon, I still will always be finding time to create games, using my experience, opinions and knowledge gained from many different games, mainly horror related, I hope to one day release a game that would be deeply fun and challenging for people! 
