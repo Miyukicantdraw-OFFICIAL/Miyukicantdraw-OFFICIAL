@@ -4,32 +4,39 @@
 Hello everyone! I'm Miyuki, I go by she/they! >v<
 
 ## ˚.⋆꒰১ About Me ໒꒱⋆.˚
-Hi everyone! I'm a student Game Developer, with a deep passion for coding things! I make games whenever I can, although I may be going into perhaps the most busiest few years of my life soon, I still will always be finding time to create games, using my experience, opinions and knowledge gained from many different games, mainly horror related, I hope to one day release a game that would be deeply fun and challenging for people! 
+Hi everyone! I'm a student game developer, with a deep passion for coding things! I make games whenever I can, although I may be going into perhaps the busiest few years of my life soon, I still will always be finding time to create games, using my experience, opinions and knowledge gained from many different games, mainly horror related, I hope to one day release a game that would be deeply fun and challenging for people! 
 
 ## ˚˖𓍢ִ໋🌷͙֒✧˚.🎀༘⋆ Featured Projects ⋆.ೃ࿔🌸*:･
-𝜗ৎ 窓の中の監視者 (The Watcher in the Window), Python game
+𝜗ৎ [The Watcher in the Window](https://pyangelo.com/sketch/cec749b361385da320df7e545b82ad39) — Python game developed through the ACMI × RMIT Young Creators Lab.
 
-𝜗ৎ Wisteria Bakery, Python Memory game
+𝜗ৎ [Wisteria Bakery: Memory Pastries!](https://pyangelo.com/sketch/ba4bc10fefce5246f1e94c8758292701) — Interactive memory game developed using Python.
 
-𝜗ৎ Markov Chains, probability program project
+𝜗ৎ [Markov Chains](https://pyangelo.com/sketch/40a0a5cce0cdb35a57096d9eac3fe03b) — Exploring probability and computational models through Python and GPN (Girls Programming Network).
 
-##  ˖Ი𐑼⋆ Coding languages I use ˖ ݁♬⋆.˚𝄞
+
+##  ˖Ი𐑼⋆ Programming Languages ˖ ݁♬⋆.˚𝄞
 𝜗ৎ Python
 
-𝜗ৎ C++ (still somewhat not fluent though!)
+𝜗ৎ C++ - currently learning!
 
-## .☘︎ ݁˖ Areas of specialties 𓂃 ࣪⋆🧣˚ ༘
+## .☘︎ ݁˖ My specialties as a Game Dev 𓂃 ࣪⋆🧣˚ ༘
 
-𝜗ৎ Unity and Gamemaker 
+𝜗ৎ Unity and GameMaker 
 
 𝜗ৎ Pixel Art
 
-𝜗ৎ Animations
+𝜗ৎ Animation
 
-𝜗ৎ Game design (specifically Top down styles)
+𝜗ৎ Game design (specifically Top-down styles)
 
-𝜗ৎ Pyangelo
+𝜗ৎ PyAngelo
 
+## ˚⊱🪷⊰˚ My other specialties ⋆˚✿🍒𐙚⋆˚
+𝜗ৎ Mathematics - Calculus and probability
+
+𝜗ৎ Psychology
+
+𝜗ৎ Reading
 ## 𖦹🍀୭˚. Interests outside of coding! ᵎᵎ｡🧷𖦹°‧
 
 𝜗ৎ Drawing (digital and on paper!)
@@ -41,13 +48,15 @@ Hi everyone! I'm a student Game Developer, with a deep passion for coding things
 𝜗ৎ Singing
 
 𝜗ৎ Piano
+
+𝜗ৎ Chess
 ## 𐙚⋆°🦢｡⋆♡ Fun Facts 𓏲๋࣭࣪˖🪼.ᐟ
 
-🎧ྀི♪⋆.✮ I have 1 cat and she's a Domestic short hair!
+🎧ྀི♪⋆.✮ I have 1 cat and she's a domestic shorthair!
 
-🎧ྀི♪⋆.✮ One of my games that I plan (or hope to) make a full playable version of has alot of small references towards multiple games I've played, as I created that game through my experiences of playing Pixel RPG horror!
+🎧ྀི♪⋆.✮ One of my games that I plan (or hope to) make a full playable version of has a lot of small references towards multiple games I've played, as I created that game through my experiences of playing Pixel RPG horror!
 ## ⋆.˚🦋༘⋆ Want to reach out? 𝄞⨾💿✮˚.⋆
-𓏲 ๋࣭ ࣪ ˖🎐 Find me Via
+𓏲 ๋࣭ ࣪ ˖🎐 Find me via
 
 Email: miyuki.rikoris.official0306@gmail.com
 
