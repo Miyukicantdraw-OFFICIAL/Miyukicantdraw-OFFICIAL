@@ -7,11 +7,11 @@ Hello everyone! I'm Miyuki, I go by she/they! >v<
 Hi everyone! I'm a student game developer, with a deep passion for coding things! I make games whenever I can, although I may be going into perhaps the busiest few years of my life soon, I still will always be finding time to create games, using my experience, opinions and knowledge gained from many different games, mainly horror related, I hope to one day release a game that would be deeply fun and challenging for people! 
 
 ## ˚˖𓍢ִ໋🌷͙֒✧˚.🎀༘⋆ Featured Projects ⋆.ೃ࿔🌸*:･
-𝜗ৎ [The Watcher in the Window](https://pyangelo.com/sketch/cec749b361385da320df7e545b82ad39) — Python game developed through the ACMI × RMIT Young Creators Lab.
+𝜗ৎ [The Watcher in the Window](https://github.com/Miyukicantdraw-OFFICIAL/The-Watcher-in-the-Window) — Python game developed through the ACMI × RMIT Young Creators Lab.
 
-𝜗ৎ [Wisteria Bakery: Memory Pastries!](https://pyangelo.com/sketch/ba4bc10fefce5246f1e94c8758292701) — Interactive memory game developed using Python.
+𝜗ৎ [Wisteria Bakery: Memory Pastries!](https://github.com/Miyukicantdraw-OFFICIAL/Wisteria-Bakery) — Interactive memory game developed using Python.
 
-𝜗ৎ [Markov Chains](https://pyangelo.com/sketch/40a0a5cce0cdb35a57096d9eac3fe03b) — Exploring probability and computational models through Python and GPN (Girls Programming Network).
+𝜗ৎ [Markov Chains](https://github.com/Miyukicantdraw-OFFICIAL/Markov-Chains) — Exploring probability and computational models through Python and GPN (Girls Programming Network).
 
 
 ##  ˖Ი𐑼⋆ Programming Languages ˖ ݁♬⋆.˚𝄞
